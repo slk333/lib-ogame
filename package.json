@@ -35,5 +35,9 @@
     "files": [
         "dist/",
         "src/"
-    ]
+    ],
+    "allowScripts": {
+        "esbuild": true,
+        "fsevents": true
+    }
 }
